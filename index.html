@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Algoritmos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1>🔍 Simulador de Búsquedas</h1>
+        <p class="subtitle">Ingeniería de Sistemas - UNAP</p>
+
+        <div class="main-layout">
+            <div class="controls-section">
+                <div class="input-group">
+                    <label>Arreglo de datos:</label>
+                    <input type="text" id="arrayInput" placeholder="10, 20, 30, 40...">
+                </div>
+
+                <div class="input-group">
+                    <label>Número objetivo:</label>
+                    <input type="number" id="targetInput" placeholder="¿Qué buscamos?">
+                </div>
+
+                <div class="button-grid">
+                    <button onclick="procesar('lineal')">Lineal</button>
+                    <button onclick="procesar('binaria')">Binaria</button>
+                    <button onclick="procesar('exponencial')">Exponencial</button>
+                    <button onclick="procesar('interpolacion')">Interpolación</button>
+                </div>
+
+                <div id="resultado" class="result-box">
+                    Esperando ejecución...
+                </div>
+            </div>
+
+            <div class="visual-section">
+                <h3>📊 Rendimiento del Algoritmo</h3>
+                <p style="font-size: 0.85em; color: #7f8c8d;">Comparación de iteraciones realizadas contra el tamaño total (n)</p>
+                <br><br> <canvas id="graficaResultados" width="450" height="250"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
