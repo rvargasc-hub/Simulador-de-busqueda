@@ -38,4 +38,4 @@ Desarrollado para el curso de **Algoritmos y Estructuras de Datos I**.
 4. Selecciona un algoritmo para ver los resultados y la comparativa de iteraciones.
 
 ---
-*Desarrollado con ❤️ para la Facultad de Ingeniería de Sistemas.*
+*Desarrollado con ❤️ para la Facultad de Ingeniería de Sistemas de la UNAP.*
